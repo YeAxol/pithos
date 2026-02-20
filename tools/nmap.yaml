@@ -1,0 +1,18 @@
+name: nmap
+description: "Network exploration and security/port scanner"
+image: instrumentisto/nmap:latest
+network_mode: host
+timeout_ms: 120000
+max_output_bytes: 2097152
+tags: [scanning, network, security]
+pull_policy: if-missing
+blocked_arg_patterns:
+  - "--script.*exploit"
+  - "--script.*brute"
+examples:
+  - description: Service version detection
+    args: ["-sV", "--open", "-p", "1-65535", "192.168.1.1"]
+  - description: Quick ping scan
+    args: ["-sn", "192.168.1.0/24"]
+  - description: OS detection
+    args: ["-O", "192.168.1.1"]

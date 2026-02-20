@@ -1,0 +1,18 @@
+name: sqlmap
+description: "Automatic SQL injection and database takeover tool"
+image: returntocorp/sqlmap:latest
+network_mode: bridge
+timeout_ms: 180000
+max_output_bytes: 2097152
+tags: [scanning, web, security, sql]
+pull_policy: if-missing
+blocked_arg_patterns:
+  - "--os-shell"
+  - "--os-cmd"
+  - "--file-write"
+  - "--file-read"
+examples:
+  - description: Basic SQL injection test
+    args: ["-u", "http://target.com/page?id=1", "--batch"]
+  - description: List databases
+    args: ["-u", "http://target.com/page?id=1", "--dbs", "--batch"]

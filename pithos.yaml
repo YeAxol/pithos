@@ -1,0 +1,10 @@
+version: "1"
+port: 3420
+security:
+  allow_network_host: true
+  max_concurrent_runs: 5
+  blocked_arg_patterns:
+    - "--privileged"
+    - "--cap-add"
+    - "--volume"
+    - "-v"

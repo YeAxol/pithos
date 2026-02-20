@@ -1,0 +1,9 @@
+name: forensics
+description: "Digital forensics and binary analysis tools"
+tools:
+  - hexdump
+  - binwalk
+  - volatility
+  - strings
+  - file
+  - ghidra

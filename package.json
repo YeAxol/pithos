@@ -1,0 +1,29 @@
+{
+  "name": "pithos",
+  "version": "1.0.0",
+  "description": "Standalone tool-execution registry for Hydra agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "pithos": "dist/cli/pithos.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli/pithos.ts",
+    "serve": "tsx src/cli/pithos.ts serve",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.15.1",
+    "pino": "^9.x",
+    "pino-pretty": "^13.x",
+    "yaml": "^2.x",
+    "zod": "^3.x"
+  },
+  "devDependencies": {
+    "@types/node": "^22.x",
+    "tsx": "^4.x",
+    "typescript": "^5.x"
+  }
+}

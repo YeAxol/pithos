@@ -1,0 +1,13 @@
+name: hashcat
+description: "World's fastest and most advanced password recovery tool"
+image: dizcza/docker-hashcat:cuda
+network_mode: none
+timeout_ms: 300000
+max_output_bytes: 1048576
+tags: [cracking, passwords, security, forensics]
+pull_policy: if-missing
+examples:
+  - description: MD5 dictionary attack
+    args: ["-m", "0", "-a", "0", "hashes.txt", "wordlist.txt"]
+  - description: SHA-256 brute force (4 chars)
+    args: ["-m", "1400", "-a", "3", "hashes.txt", "?a?a?a?a"]

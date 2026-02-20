@@ -1,0 +1,9 @@
+name: security
+description: "Security testing and penetration testing tools"
+tools:
+  - nmap
+  - gobuster
+  - sqlmap
+  - hashcat
+  - burpsuite
+  - ghidra

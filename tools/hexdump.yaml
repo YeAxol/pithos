@@ -1,0 +1,14 @@
+name: hexdump
+description: "Display file contents in hexadecimal and ASCII"
+image: alpine:latest
+entrypoint: /usr/bin/hexdump
+network_mode: none
+timeout_ms: 30000
+max_output_bytes: 1048576
+tags: [forensics, binary, analysis]
+pull_policy: if-missing
+examples:
+  - description: Canonical hex+ASCII dump
+    args: ["-C", "/workspace/input"]
+  - description: Raw hex dump
+    args: ["-x", "/workspace/input"]

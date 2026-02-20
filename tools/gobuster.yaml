@@ -1,0 +1,13 @@
+name: gobuster
+description: "Directory/file, DNS and VHost busting tool written in Go"
+image: ghcr.io/oj/gobuster:latest
+network_mode: bridge
+timeout_ms: 120000
+max_output_bytes: 2097152
+tags: [scanning, web, security, fuzzing]
+pull_policy: if-missing
+examples:
+  - description: Directory brute-force
+    args: ["dir", "-u", "http://target.com", "-w", "/usr/share/wordlists/common.txt"]
+  - description: DNS brute-force
+    args: ["dns", "-d", "target.com", "-w", "/usr/share/wordlists/dns.txt"]

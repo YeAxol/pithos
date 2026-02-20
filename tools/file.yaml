@@ -1,0 +1,14 @@
+name: file
+description: "Determine file type"
+image: alpine:latest
+entrypoint: /usr/bin/file
+network_mode: none
+timeout_ms: 15000
+max_output_bytes: 65536
+tags: [forensics, binary, analysis]
+pull_policy: if-missing
+examples:
+  - description: Identify file type
+    args: ["/workspace/input"]
+  - description: MIME type output
+    args: ["-i", "/workspace/input"]

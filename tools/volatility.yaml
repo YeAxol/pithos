@@ -1,0 +1,15 @@
+name: volatility
+description: "Memory forensics framework"
+image: sk4la/volatility:latest
+network_mode: none
+timeout_ms: 180000
+max_output_bytes: 4194304
+tags: [forensics, memory, analysis]
+pull_policy: if-missing
+examples:
+  - description: List processes from memory dump
+    args: ["-f", "/workspace/input", "windows.pslist"]
+  - description: Network connections
+    args: ["-f", "/workspace/input", "windows.netstat"]
+  - description: Detect injected code
+    args: ["-f", "/workspace/input", "windows.malfind"]

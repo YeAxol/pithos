@@ -1,0 +1,11 @@
+name: burpsuite
+description: "Web application security testing platform (headless/community)"
+image: public.ecr.aws/portswigger/burpsuite:community
+network_mode: bridge
+timeout_ms: 120000
+max_output_bytes: 2097152
+tags: [web, security, proxy, scanning]
+pull_policy: if-missing
+examples:
+  - description: Run active scan
+    args: ["--headless", "--project-file=/tmp/project.burp", "--user-config-file=/tmp/config.json"]

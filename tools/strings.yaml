@@ -1,0 +1,14 @@
+name: strings
+description: "Print printable strings from binary files"
+image: alpine:latest
+entrypoint: /usr/bin/strings
+network_mode: none
+timeout_ms: 30000
+max_output_bytes: 1048576
+tags: [forensics, binary, analysis]
+pull_policy: if-missing
+examples:
+  - description: Extract strings from binary
+    args: ["/workspace/input"]
+  - description: Minimum length 8 characters
+    args: ["-n", "8", "/workspace/input"]

@@ -1,0 +1,15 @@
+name: binwalk
+description: "Firmware analysis and extraction tool"
+image: rjocoleman/binwalk:latest
+network_mode: none
+timeout_ms: 120000
+max_output_bytes: 2097152
+tags: [forensics, firmware, binary, analysis]
+pull_policy: if-missing
+examples:
+  - description: Scan for signatures
+    args: ["/workspace/input"]
+  - description: Extract embedded files
+    args: ["-e", "/workspace/input"]
+  - description: Entropy analysis
+    args: ["-E", "/workspace/input"]

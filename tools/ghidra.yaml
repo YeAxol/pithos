@@ -1,0 +1,11 @@
+name: ghidra
+description: "NSA reverse engineering framework (headless mode)"
+image: ghidra/ghidra-runner:latest
+network_mode: none
+timeout_ms: 300000
+max_output_bytes: 4194304
+tags: [reversing, binary, forensics, security]
+pull_policy: if-missing
+examples:
+  - description: Analyze binary headless
+    args: ["/tmp/project", "MyProject", "-import", "/workspace/input", "-postScript", "HeadlessAnalysis.java"]
